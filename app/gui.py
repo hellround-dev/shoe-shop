@@ -49,7 +49,7 @@ class ShoeStoreApp:
         frame.place(relx=0.5, rely=0.5, anchor="center")
 
         ttk.Label(frame, text="Вход в систему", font=("Helvetica", 20, "bold")).pack(pady=(0, 20))
-        ttk.Label(frame, text="Введите логин (admin, manager, client):").pack(anchor="w")
+        ttk.Label(frame, text="Введите логин:").pack(anchor="w")
 
         self.login_entry = ttk.Entry(frame, width=30, font=("Helvetica", 13))
         self.login_entry.pack(pady=(5, 15))
