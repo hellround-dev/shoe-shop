@@ -1,0 +1,6 @@
+.venv/
+build/
+dist/
+ShoeStore-release/
+*.zip
+database/*.db
